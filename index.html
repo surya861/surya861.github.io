@@ -6,59 +6,98 @@
 <title>Surya Raja | .NET Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f7fa;--ink:#14233b;--mute:#4d5d75;--line:#cfd8e6;--accent:#1d4ed8;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1726;--ink:#e8eefb;--mute:#a7b5cc;--line:#2a3a55;--accent:#7aa2ff;color-scheme:dark}}
+:root{--bg:#f3f6fc;--card:#fff;--ink:#101a33;--mute:#52607c;--line:#d8e0f0;--accent:#3b4fe0;--hero:#111b45;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1124;--card:#141d38;--ink:#eaf0ff;--mute:#a9b6d6;--line:#283559;--accent:#8fa0ff;--hero:#17234f;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 'Source Sans 3',sans-serif}
-main{max-width:46rem;margin:auto;padding:2.5rem 1.25rem}
-h1,h2,h3{font-family:Sora,sans-serif;line-height:1.25}
-h1{font-size:clamp(2.6rem,11vw,4.5rem);margin:0;font-weight:800}
-h2{font-size:1.4rem;margin:3rem 0 1rem;border-bottom:2px solid var(--line);padding-bottom:.4rem}
-h3{font-size:1.05rem;margin:1.5rem 0 .25rem}
-a{color:var(--accent);font-weight:600;margin-right:1rem;display:inline-block}
-p,li{max-width:65ch}
+h1,h2,h3,b{font-family:Sora,sans-serif;line-height:1.2}
+header{background:radial-gradient(circle at 85% 10%,#4b3fd6,transparent 55%),var(--hero);color:#fff;padding:3.5rem 1.25rem}
+.wrap{max-width:62rem;margin:auto}
+.top{display:flex;flex-wrap:wrap;gap:2.5rem;align-items:center}
+.intro{flex:1 1 20rem}
+h1{font-size:clamp(3rem,10vw,5rem);margin:0 0 .5rem}
+header a{display:inline-block;color:#fff;border:1px solid #fff8;border-radius:2rem;padding:.45rem 1.2rem;margin:.3rem .4rem 0 0;text-decoration:none;font-weight:600}
+header a:first-of-type{background:#fff;color:#111b45}
+header a:hover{transform:translateY(-2px)}
+.grid{flex:1 1 18rem;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.grid div{border:1px solid #fff4;background:#ffffff12;padding:1.2rem;border-radius:.4rem}
+.grid b{display:block;font-size:2rem;color:#7ef0c4}
+main{max-width:62rem;margin:auto;padding:1rem 1.25rem 3rem}
+h2{font-size:1.6rem;margin:3rem 0 1rem}
+main>ul{list-style:none;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+main>ul li,dl div,.proj a{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.2rem}
+.proj{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.proj a{color:var(--accent);font:600 1.1rem Sora,sans-serif;text-decoration:none;border-top:4px solid var(--accent)}
+.proj a:hover{transform:translateY(-4px)}
+dl{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+dt{font:600 1rem Sora,sans-serif;color:var(--accent)}dd{margin:.4rem 0 0;color:var(--mute)}
 .mute{color:var(--mute)}
-dt{font-weight:600}dd{margin:0 0 .9rem;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+a{transition:transform .2s}
 </style>
 </head>
 <body>
-<main>
-<header>
+<header><div class="wrap top"><div class="intro">
 <h1>Surya Raja</h1>
-<p><strong>.NET developer in Thanjavur, India.</strong> I build secure web and desktop applications with C#, ASP.NET Core and SQL Server. 3+ years of experience, available to join immediately.</p>
+<p><strong>.NET developer in Thanjavur, India.</strong> I build secure web and desktop applications with C#, ASP.NET Core and SQL Server. 3+ years of experience, available to join immediately. Skilled in Agentic AI and agent-driven automation, live issue handling, and microservices and monolithic architectures.</p>
 <a href="mailto:surajsurya861@gmail.com">Email me</a>
 <a href="https://linkedin.com/in/surya-raja-a36171236">LinkedIn</a>
 <a href="https://github.com/surya861">GitHub</a>
-</header>
+</div><div class="grid">
+<div><b>3+</b>years of experience</div><div><b>6x</b>faster camera feature</div>
+<div><b>15%</b>licensing cost cut</div><div><b>.NET 8</b>migration lead</div></div></div></header>
+<main>
 
 <h2>Experience</h2>
 <h3>Software Developer, Sardonyx Technologies</h3>
 <p class="mute">October 2023 to December 2026</p>
-<p>Worked on Video Guard, a video management system used by government sites.</p>
+<p>Worked on Video Guard, a video management system used on government sites in Dubai, Sharjah and Kerala.</p>
 <ul>
 <li>Led the migration of the web application from .NET Framework to .NET Core 8.</li>
 <li>Delivered a camera feature that runs 6x faster than the previous approach.</li>
 <li>Built an in-house media server that cut licensing costs by about 15%.</li>
 <li>Built Map Dashboard, Settings, User Privileges and Inventory modules.</li>
 <li>Integrated IP and analog cameras over RTSP for live view and playback.</li>
-<li>Fixed security findings from Burp Suite, HCL AppScan and Fortify before launch.</li>
+<li>Fixed all security findings from Burp Suite, HCL AppScan and Fortify before launch (100% remediated).</li>
+<li>Built an orchestrator for Map Dashboard and Live View, automating 70% of setup.</li>
+<li>Automated video-feed analysis and reporting, improving operational efficiency by 20%.</li>
+<li>Owned the end-to-end flow of the Sharjah Government VMS rollout for about a year, coordinating streaming, storage and remote access across 3 sites.</li>
+<li>Built the modules with C#, ASP.NET MVC, REST APIs and SQL Server, using dependency injection in monolithic and microservice projects.</li>
+<li>Built alarm workflows linking the VMS to 2 third-party alarm and access-control systems.</li>
+<li>Wrote SQL stored procedures and functions, optimized queries, used Entity Framework and LINQ, secured APIs with JWT and wrote xUnit/NUnit tests.</li>
+<li>Built UI with React, JavaScript and HTML/CSS; handled release builds, publishing and installers with Git and TFS; fixed live issues and added features.</li>
+<li>Used Claude Code Agent Skills, Subagents and AI agents to automate repetitive work, in a 4 to 5 member Agile/Scrum team tracking work in Jira.</li>
 </ul>
 
 <h2>Projects on GitHub</h2>
+<div class="proj">
 <a href="https://github.com/surya861/Food-Application-backend-code">Food application backend</a>
 <a href="https://github.com/surya861/SIGN-UP-LOGIN-CRUD-operation-using-JDBC-API">Signup and login with JDBC</a>
 <a href="https://github.com/surya861/spotify_duplicate_front_end">Spotify clone front end</a>
 
+</div>
 <h2>Skills</h2>
 <dl>
-<dt>Development</dt><dd>C#, .NET Core 8, ASP.NET Core and MVC, Web API, Entity Framework, LINQ, WCF, React, JavaScript, HTML, CSS, Golang</dd>
-<dt>Data</dt><dd>SQL Server, PostgreSQL, stored procedures, query optimization</dd>
-<dt>Security and testing</dt><dd>JWT, secure coding, Burp Suite, HCL AppScan, Fortify, xUnit, NUnit</dd>
-<dt>Cloud and tools</dt><dd>Azure App Service and Functions, Git, TFS, Jira, Claude Code, Cursor, Codex</dd>
+<div><dt>Languages and frameworks</dt><dd>C#, .NET Core 8, .NET Framework, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework, LINQ, WCF, Dependency Injection, React, Angular (basics), JavaScript, HTML, CSS, Golang</dd></div>
+<div><dt>Databases</dt><dd>SQL Server, PostgreSQL, stored procedures, SQL queries and functions, query optimization</dd></div>
+<div><dt>APIs and integration</dt><dd>REST APIs, Web API, JWT authentication, WCF services, RTSP, third-party integration, Postman</dd></div>
+<div><dt>Application security</dt><dd>Burp Suite, HCL AppScan, Fortify, vulnerability assessment, penetration testing, secure coding</dd></div>
+<div><dt>Cloud, testing and tools</dt><dd>Azure App Service, Azure Functions, Azure AI, Azure Cognitive Services, xUnit, NUnit, unit testing, Git, TFS, Jira, YouTrack, cluster setup and handling</dd></div>
+<div><dt>AI engineering</dt><dd>Claude Code, Cursor AI, Codex, Agentic AI, AI agents, agent skills, subagents, hooks, .md files, AI orchestrators, AI automation</dd></div>
+<div><dt>Practices</dt><dd>OOP, SOLID, Agile, Scrum, debugging, code optimization, API testing, microservices, monolithic architecture, legacy modernization</dd></div>
 </dl>
 
 <h2>Education and certifications</h2>
 <p>B.E. Electronics and Communication Engineering, Anjalai Ammal Mahalingam Engineering College, 2022. CGPA 7.4/10.</p>
-<p>Claude Code and Agent Skills courses (Anthropic, 2026), Azure AI (Coursera, 2025).</p>
+<ul>
+<li>Claude Code 101, Claude Code in Action, Introduction to Agent Skills, Introduction to Subagents (Anthropic, August 2026)</li>
+<li>Azure AI (Coursera, August to September 2025)</li>
+<li>Prompt Engineering for AI (self-study, August 2025)</li>
+<li>Penetration Testing (company seminar, March 2025)</li>
+<li>Cybersecurity and Network Security (company seminar, December 2024 to January 2025)</li>
+</ul>
+<h2>Languages</h2>
+<p>English (professional working proficiency), Tamil (native)</p>
 </main>
 </body>
 </html>
